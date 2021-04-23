@@ -1,1 +1,1 @@
-Concept 3 - Recipe finder
+Concept 3 - Recipe finder / cooking on remote
