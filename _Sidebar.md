@@ -1,4 +1,4 @@
-- [Intro 1](https://github.com/ralfz123/real-time-web-2021/wiki/)
+- [Intro](https://github.com/ralfz123/real-time-web-2021/wiki/)
 
 ## Table of Contents
 - [Concept 1](https://github.com/ralfz123/real-time-web-2021/wiki/Concept-1)
